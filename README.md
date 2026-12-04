@@ -1,13 +1,13 @@
 # renovate-config
 
-Shareable Config Presets for Renovate
+A shareable configuration preset for Renovate.
 
 ## Usage
 
+Add the following to your repository's `renovate.json`.
+
 ```json
 {
-  "extends": [
-    "github>eslint-recommended/renovate-config"
-  ]
+  "extends": ["github>eslint-recommended/renovate-config"]
 }
 ```
